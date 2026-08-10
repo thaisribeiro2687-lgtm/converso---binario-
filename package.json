@@ -1,4 +1,9 @@
 {
+  "scripts": {
+    "test": "jest",
+    "coverage": "jest --coverage",
+    "test:ci": "jest --ci --reporters=default --reporters=jest-junit"
+  },
   "dependencies": {
     "express": "^5.2.1",
     "swagger-ui-express": "^5.0.1",
